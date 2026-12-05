@@ -14,11 +14,15 @@ O Grão a Grão é um projeto de software que organiza a captação de doações
 
 Este repositório guarda o site institucional do projeto. Nele, a proposta é apresentada em seções: a importância da rede, a marca (nome, símbolo, moeda e selo), o ciclo de funcionamento em quatro etapas, as gerações atendidas (infância e terceira idade), o diferencial para as instituições, o certificado de reconhecimento e a rede de participantes.
 
-A mascote do projeto é a **Dona Papuda**, presente nas imagens e nos selos do site.
-
 ![Foto de abertura do site do Grão a Grão](https://raw.githubusercontent.com/luisrenaato/grao-a-grao/main/assets/png/hero-1.jpg)
 
-_Foto de abertura do site._
+_Foto de abertura do site: a entrega de alimentos a quem recebe, uma das gerações atendidas pela rede._
+
+A mascote do projeto é a **Dona Papuda**, presente nas imagens e nos selos do site.
+
+<img src="https://raw.githubusercontent.com/luisrenaato/grao-a-grao/main/assets/png/dona-papuda.png" alt="Dona Papuda, mascote do Grão a Grão" width="130">
+
+_Dona Papuda, a mascote do Grão a Grão._
 
 
 ---
