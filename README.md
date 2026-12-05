@@ -6,7 +6,7 @@ Site no ar: [luisrenaato.github.io/grao-a-grao](https://luisrenaato.github.io/gr
 
 ![HTML5](https://img.shields.io/badge/HTML5--E34F26?style=flat&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3--1572B6?style=flat&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript--F7DF1E?style=flat&logo=javascript&logoColor=black) ![site](https://img.shields.io/badge/site-no_ar-brightgreen?style=flat)
 
-<img src="https://raw.githubusercontent.com/luisrenaato/grao-a-grao/main/assets/png/logo-grao-a-grao.png" alt="Logo do Grão a Grão" width="180">
+<img src="https://raw.githubusercontent.com/luisrenaato/grao-a-grao/main/assets/png/logo-grao-a-grao_marrom.png" alt="Logo do Grão a Grão" width="180">
 
 ## 📋 Sobre
 
