@@ -85,11 +85,11 @@ _Selo de reconhecimento Amigo da ONG, entregue às instituições no fim do cicl
 
 | Tecnologia | Uso |
 |---|---|
-| HTML5 | Estrutura e conteúdo das páginas |
-| CSS3 | Estilos, animações e responsividade |
-| JavaScript (puro) | Animações de rolagem, interações e efeitos |
+| <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="18"> HTML5 | Estrutura e conteúdo das páginas |
+| <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="18"> CSS3 | Estilos, animações e responsividade |
+| <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="18"> JavaScript (puro) | Animações de rolagem, interações e efeitos |
 | SVG | Logo, emblema do Grão Verde e ícones desenhados no próprio código |
-| Google Fonts | Fontes Inter e Plus Jakarta Sans |
+| <img src="https://cdn.jsdelivr.net/npm/simple-icons@v13/icons/googlefonts.svg" width="18"> Google Fonts | Fontes Inter e Plus Jakarta Sans |
 
 
 ---
