@@ -6,7 +6,7 @@ Site no ar: [luisrenaato.github.io/grao-a-grao](https://luisrenaato.github.io/gr
 
 ![HTML5](https://img.shields.io/badge/HTML5--E34F26?style=flat&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3--1572B6?style=flat&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript--F7DF1E?style=flat&logo=javascript&logoColor=black) ![site](https://img.shields.io/badge/site-no_ar-brightgreen?style=flat)
 
-![Logo do Grão a Grão](https://raw.githubusercontent.com/luisrenaato/grao-a-grao/main/assets/png/logo-grao-a-grao.png)
+<img src="https://raw.githubusercontent.com/luisrenaato/grao-a-grao/main/assets/png/logo-grao-a-grao.png" alt="Logo do Grão a Grão" width="180">
 
 ## 📋 Sobre
 
@@ -51,7 +51,7 @@ _Foto de abertura do site._
 
 Os critérios formais de validação, pontuação e emissão ainda serão definidos pelo projeto, como o próprio site informa.
 
-![Selo Amigo da ONG](https://raw.githubusercontent.com/luisrenaato/grao-a-grao/main/assets/png/selo-amigo-da-ong.png)
+<img src="https://raw.githubusercontent.com/luisrenaato/grao-a-grao/main/assets/png/selo-amigo-da-ong.png" alt="Selo Amigo da ONG" width="130">
 
 _Selo de reconhecimento Amigo da ONG, entregue às instituições no fim do ciclo._
 
@@ -103,4 +103,3 @@ Não é necessário instalar nada: o site é estático.
 ## 📌 Status
 
 Site publicado no GitHub Pages e em apresentação. O projeto está em articulação com parceiros de captação de alimentos.
-Link: (https://luisrenaato.github.io/grao-a-grao/)
