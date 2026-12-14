@@ -107,3 +107,12 @@ Não é necessário instalar nada: o site é estático.
 ## 📌 Status
 
 Site publicado no GitHub Pages e em apresentação. O projeto está em articulação com parceiros de captação de alimentos.
+
+
+## Como contribuir
+
+1. Faça um fork deste repositório.
+2. Clone o seu fork e crie uma branch para a sua alteração: `git checkout -b minha-mudanca`
+3. Faça as alterações e commite com uma mensagem clara.
+4. Envie a branch para o seu fork: `git push origin minha-mudanca`
+5. Abra um Pull Request descrevendo o que mudou e por quê.
