@@ -2,7 +2,9 @@
 
 Plataforma de organização, acompanhamento e reconhecimento de doações de alimentos entre instituições — com transparência e rastreabilidade.
 
-Site no ar: [luisrenaato.github.io/grao-a-grao](https://luisrenaato.github.io/grao-a-grao/)
+**Site no ar:** [luisrenaato.github.io/grao-a-grao](https://luisrenaato.github.io/grao-a-grao/)
+
+> **Em uma frase:** quem doa sabe que o alimento chegou, quem recebe consegue comprovar, e a rede guarda esse histórico — grão a grão.
 
 <a href="https://developer.mozilla.org/pt-BR/docs/Web/HTML"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="30" alt="HTML5"></a> <a href="https://developer.mozilla.org/pt-BR/docs/Web/CSS"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="30" alt="CSS3"></a> <a href="https://developer.mozilla.org/pt-BR/docs/Web/JavaScript"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="30" alt="JavaScript"></a>
 
@@ -106,4 +108,20 @@ Não é necessário instalar nada: o site é estático.
 
 ## 📌 Status
 
-Site publicado no GitHub Pages e em apresentação. O projeto está em articulação com parceiros de captação de alimentos.
+Site publicado no GitHub Pages e em apresentação. O projeto, nascido como projeto de faculdade, está em articulação com parceiros de captação de alimentos.
+
+## 🧭 Próximos passos
+
+- [ ] Definir os critérios formais de validação das doações, de pontuação em Grão Verde e de emissão do certificado "Amigo da ONG".
+- [ ] Avançar da apresentação institucional para o registro real das doações entre as instituições participantes.
+
+## 👥 Autoria e contato
+
+Projeto de Luis Renato Silva Fernandes, estudante de Engenharia de Software.
+
+- GitHub: [@luisrenaato](https://github.com/luisrenaato)
+- E-mail: luisrenaatodev@gmail.com
+
+## 📄 Licença
+
+Projeto acadêmico, sem licença aberta definida até o momento. Para reutilizar o conteúdo ou a identidade visual, fale com o autor pelo e-mail acima.
