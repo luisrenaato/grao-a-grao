@@ -10,6 +10,8 @@ Plataforma de organização, acompanhamento e reconhecimento de doações de ali
 
 <img src="https://raw.githubusercontent.com/luisrenaato/grao-a-grao/main/assets/png/logo-grao-a-grao_marrom.png" alt="Logo do Grão a Grão" width="180">
 
+![Site do Grão a Grão — Cada grão conta](assets/site.png)
+
 ## 📋 Sobre
 
 O Grão a Grão é um projeto de software que organiza a captação de doações de alimentos e dá transparência a toda a cadeia da doação: quem doa sabe que o alimento chegou, quem recebe consegue comprovar, e um registro comum guarda essa história mesmo quando as equipes mudam.
