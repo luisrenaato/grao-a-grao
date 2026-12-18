@@ -28,6 +28,7 @@ h3{font-size:1.25rem;letter-spacing:-.02em;line-height:1.2}
 .pre i{position:absolute;bottom:20%;left:50%;width:110px;height:2px;margin-left:-55px;background:var(--line);overflow:hidden}
 .pre i::after{content:"";position:absolute;inset:0;background:var(--green);transform:translateX(-100%);animation:ld 1.3s var(--out) forwards}
 .ready .pre{opacity:0;transform:scale(1.04);pointer-events:none}
+.semjs .pre{display:none}.semjs .rv,.semjs .w,.semjs .cert{opacity:1;transform:none;filter:none}
 @keyframes pin{to{opacity:1;transform:none}}@keyframes ld{to{transform:none}}
 
 header{position:fixed;inset:.75rem .75rem auto;z-index:50;display:flex;justify-content:center}

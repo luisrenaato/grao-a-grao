@@ -126,11 +126,11 @@ if(sim){
   seals.forEach((s,i)=>s.classList.toggle('on',i<e));cq.classList.toggle('on',done);
   cs.textContent=done?'Liberado':'Bloqueado · faltam '+(NEED-e)+' selo'+(NEED-e>1?'s':'');
   const sg=done?3:e>0?2:total>0?1:-1;fl.forEach((li,i)=>li.classList.toggle('on',i<=sg));
-  setPts(total);don.textContent=done?'Simulação concluída':'Simular uma doação';don.disabled=done;rst.hidden=total===0;
+  setPts(total);const hadFocus=d.activeElement===don;don.textContent=done?'Simulação concluída':'Simular uma doação';don.disabled=done;rst.hidden=total===0;if(done&&hadFocus)rst.focus();
   chip.textContent=msg||'Dona Papuda · guia da rede';live.textContent=msg||''};
  don.addEventListener('click',()=>{const b=Math.floor(total/PER);total+=ADD;const a=Math.floor(total/PER);plus.classList.remove('go');void plus.offsetWidth;plus.classList.add('go');
   render(Math.min(NEED,a)>=NEED?'Certificado liberado':a>b?'Selo conquistado':'Boa! +'+ADD+' Grão Verde')});
- rst.addEventListener('click',()=>{total=0;render('')});
+ rst.addEventListener('click',()=>{total=0;render('');don.focus()});
 }
 {const L=[...d.querySelectorAll('nav ul a')],M=L.map(a=>d.querySelector(a.getAttribute('href'))).filter(Boolean);
  if(M.length){const o=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)L.forEach(a=>a.classList.toggle('act',a.getAttribute('href')==='#'+e.target.id))}),{rootMargin:'-35% 0px -55% 0px'});M.forEach(m=>o.observe(m))}

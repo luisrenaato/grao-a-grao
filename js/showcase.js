@@ -25,16 +25,19 @@ const mac=[
 {t:'Certificado',c:'sx-cert',h:`<div><div><img class="l" src="${I}logo-grao-a-grao.png" alt=""><span class="sx-sm">Certificado de reconhecimento</span><h4>Amigo da ONG</h4><p class="sx-sm">Por registrar e validar doações com transparência, concedemos este título a</p><div class="nm">Padaria Sol</div><span class="sx-chip g">Documento demonstrativo — sem validade</span></div></div>`}];
 const build=(el,list,o)=>{
  const box=d.createElement('div');box.className='sx-box '+o.cls;const inn=d.createElement('div');inn.className='sx-in';
- inn.innerHTML=list.map(s=>`<div class="sx-s ${s.c||''}">${o.mac?s.h:s.h.map((x,i)=>A(x,i)).join('')}</div>`).join('');
+ const uid=el.id||'sx';
+ inn.innerHTML=list.map((s,i)=>`<div class="sx-s ${s.c||''}" id="${uid}-panel-${i}" role="tabpanel" aria-labelledby="${uid}-tab-${i}">${o.mac?s.h:s.h.map((x,j)=>A(x,j)).join('')}</div>`).join('');
  if(!o.mac)inn.insertAdjacentHTML('beforeend',SB+`<div class="sx-tb">${list.map((s,i)=>`<span data-i="${i}"><svg viewBox="0 0 24 24">${IC[o.ic[i]]}</svg>${s.t}</span>`).join('')}</div>`);box.appendChild(inn);(o.lid||el).appendChild(box);
  const tabs=d.createElement('div');tabs.className='sx-tabs';tabs.setAttribute('role','tablist');
- tabs.innerHTML=list.map((s,i)=>`<button type="button" role="tab">${s.t}</button>`).join('');el.appendChild(tabs);
- const S=[...inn.querySelectorAll(':scope>.sx-s')],B=[...tabs.children];let k=-1,tm,vis=false,hold=false;
+ tabs.innerHTML=list.map((s,i)=>`<button type="button" role="tab" id="${uid}-tab-${i}" aria-controls="${uid}-panel-${i}">${s.t}</button>`).join('');el.appendChild(tabs);
+ const S=[...inn.querySelectorAll(':scope>.sx-s')],B=[...tabs.children];let k=-1,tm,vis=false,hold=false,fhold=false;
  const fit=()=>{const w=box.clientWidth,s=w/o.w;inn.style.transform=`scale(${s})`;box.style.height=o.h*s+'px'};
  const set=i=>{k=(i+list.length)%list.length;S.forEach((x,j)=>x.classList.toggle('on',j==k));B.forEach((x,j)=>{x.classList.toggle('on',j==k);x.setAttribute('aria-selected',j==k);x.tabIndex=j==k?0:-1});inn.querySelectorAll('.sx-tb span').forEach((x,j)=>x.classList.toggle('on',j==k))};
- const run=()=>{clearInterval(tm);if(!rm&&vis&&!hold)tm=setInterval(()=>set(k+1),o.ms||3400)};
- B.forEach((b,i)=>b.addEventListener('click',()=>{set(i);run()}));inn.addEventListener('click',e=>{const t=e.target.closest('.sx-tb span');if(t){set(+t.dataset.i);run()}});tabs.addEventListener('keydown',e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft'){set(k+(e.key==='ArrowRight'?1:-1));B[k].focus();run();e.preventDefault()}});
+ const run=()=>{clearInterval(tm);if(!rm&&vis&&!hold&&!fhold&&!d.hidden)tm=setInterval(()=>set(k+1),o.ms||3400)};
+ B.forEach((b,i)=>b.addEventListener('click',()=>{set(i);run()}));inn.addEventListener('click',e=>{const t=e.target.closest('.sx-tb span');if(t){set(+t.dataset.i);run()}});tabs.addEventListener('keydown',e=>{const n=e.key==='ArrowRight'?k+1:e.key==='ArrowLeft'?k-1:e.key==='Home'?0:e.key==='End'?list.length-1:null;if(n!==null){set(n);B[k].focus();run();e.preventDefault()}});
  box.addEventListener('pointerenter',()=>{hold=true;run()});box.addEventListener('pointerleave',()=>{hold=false;run()});
+ el.addEventListener('focusin',()=>{fhold=true;run()});el.addEventListener('focusout',e=>{if(!el.contains(e.relatedTarget)){fhold=false;run()}});
+ d.addEventListener('visibilitychange',run);
  new IntersectionObserver(e=>{vis=e[0].isIntersecting;run()},{threshold:.3}).observe(box);
  if(window.ResizeObserver)new ResizeObserver(fit).observe(box);fit();set(0);
 };
