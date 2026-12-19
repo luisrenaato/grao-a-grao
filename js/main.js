@@ -30,8 +30,14 @@ if(!rm){
   if(sc){const r=sc.parentElement.getBoundingClientRect(),p=Math.min(1,Math.max(0,(vh-r.top)/(vh*.8))),m=false;sc.style.transform=`rotateX(${20*(1-p)}deg) scale(${m?.9+.1*p:1.05-.05*p})`}};
  let q=false;addEventListener('scroll',()=>{if(!q){q=true;requestAnimationFrame(()=>{onS();q=false})}},{passive:true});onS();
  if(matchMedia('(hover:hover)').matches)d.querySelectorAll('[data-tilt]').forEach(el=>{
-  el.addEventListener('pointermove',e=>{const r=el.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;el.style.setProperty('--mx',x*100+'%');el.style.setProperty('--my',y*100+'%');el.style.transform=`perspective(1000px) rotateX(${(.5-y)*4}deg) rotateY(${(x-.5)*5}deg)`});
-  el.addEventListener('pointerleave',()=>{el.style.transform=''})});
+  let r=null,pend=null;
+  el.addEventListener('pointerenter',()=>{r=el.getBoundingClientRect()});
+  el.addEventListener('pointermove',e=>{if(!r)r=el.getBoundingClientRect();
+   const x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;
+   if(pend)return;pend=requestAnimationFrame(()=>{pend=null;
+    el.style.setProperty('--mx',x*100+'%');el.style.setProperty('--my',y*100+'%');
+    el.style.transform=`perspective(1000px) rotateX(${(.5-y)*4}deg) rotateY(${(x-.5)*5}deg)`})});
+  el.addEventListener('pointerleave',()=>{r=null;if(pend)cancelAnimationFrame(pend);pend=null;el.style.transform=''})});
 }
 
 if(sc){
